@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - Cozy Coffee Shop</title>
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="images/logo.jpg" alt="Cozy Coffee Shop Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-intro">
+      <h2>Contact Us</h2>
+      <p>We’d love to hear from you! Whether it’s a question, feedback, or just to say hi — reach out anytime.</p>
+    </section>
+
+    <section class="contact-details">
+      <div class="form-section">
+        <form>
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <div class="info-section">
+        <h3>Visit Us</h3>
+        <p>123 Brew Lane, Bean City, 45678</p>
+        <p>Email: <a href="mailto:hello@cozycoffee.com">hello@cozycoffee.com</a></p>
+        <p>Phone: +1 234 567 8900</p>
+        <p>Open: Mon–Sun, 8AM – 8PM</p>
+
+        <div class="map">
+          <iframe 
+            src="https://maps.google.com/maps?q=Coffee%20Shop&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+            width="100%" height="200" frameborder="0" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Cozy Coffee Shop | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

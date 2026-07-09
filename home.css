@@ -1,0 +1,145 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base styles */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  color: #4a4a4a;
+}
+
+/* Header and Navigation */
+.main-header {
+  background-color: #4b3f28;
+  color: #fff;
+  padding: 10px 0;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.logo {
+  height: 50px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('https://via.placeholder.com/1200x600?text=Coffee+Shop+Image');
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  text-align: center;
+  color: #4b3f28;
+}
+
+.hero-content h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+/* Intro Story Box */
+.intro-text {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.intro-text h2 {
+  font-size: 2em;
+  margin-bottom: 15px;
+  color: #4b3f28;
+  text-align: center;
+}
+
+.intro-text p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* Quote */
+.coffee-quote {
+  font-style: italic;
+  font-size: 1.4em;
+  color: #6b4f34;
+  text-align: center;
+  margin: 25px auto;
+  max-width: 600px;
+  border-left: 4px solid #c88e00;
+  padding-left: 15px;
+}
+
+.coffee-quote span {
+  display: block;
+  margin-top: 8px;
+  font-size: 1em;
+  font-weight: bold;
+  color: #4b3f28;
+}
+
+/* Footer */
+footer {
+  background-color: #4b3f28;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 2em;
+  }
+
+  .hero-content p {
+    font-size: 1em;
+  }
+
+  .intro-text {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fefaf6;
+  color: #3e2f1c;
+  line-height: 1.6;
+}
+
+/* Center logo neatly with spacing */
+.logo {
+  display: block;
+  margin: 20px auto 10px;
+  height: 60px;
+}
+
+/* Header / Navigation */
+.header {
+  background-color: #d8c3a5;
+  padding: 10px 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #3e2f1c;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #6b4f3b;
+}
+
+/* Content Container */
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.about-container h1,
+.about-container h2 {
+  color: #6b4f3b;
+  margin-bottom: 10px;
+}
+
+/* Sections */
+.story,
+.mission {
+  margin-bottom: 40px;
+}
+
+.team {
+  margin-top: 50px;
+}
+
+/* Team Member Styles */
+.team-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.member {
+  text-align: center;
+  flex: 1 1 200px;
+  max-width: 250px;
+}
+
+.member img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Quote Section */
+.quote {
+  background-color: #ede0d4;
+  padding: 25px 20px;
+  text-align: center;
+  font-style: italic;
+  border-left: 5px solid #a47148;
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+/* Footer */
+footer {
+  background-color: #d8c3a5;
+  color: #3e2f1c;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Link at Bottom */
+.about-container p a {
+  text-decoration: none;
+  color: #a0522d;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.about-container p a:hover {
+  color: #6b4f3b;
+}

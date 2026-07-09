@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu - Cozy Coffee Shop</title>
+  <link rel="stylesheet" href="menu.css" />
+</head>
+<body>
+
+<header class="main-header">
+  <div class="nav-container">
+    <img src="images/logo.jpg" alt="Cozy Coffee Logo" class="logo" />
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="specials-bar">☕ Today's Special: Caramel Macchiato & Blueberry Muffin Combo – $6.50!</section>
+<section class="new-bar">🌿 Vegan Special: Avocado Toast & Matcha Latte | 🍹 Try our Almond Milkshake!</section>
+
+<!-- (Rest of the code remains unchanged, starting from <main>) -->
+    <main>  
+  <h1>Our Menu</h1>    <!-- Filter Buttons -->    <div class="filter-bar">  
+    <button class="filter-btn active" data-filter="all">All</button>  
+    <button class="filter-btn" data-filter="coffee">Coffee</button>  
+    <button class="filter-btn" data-filter="snacks">Snacks</button>  
+    <button class="filter-btn" data-filter="vegan">Vegan</button>  
+    <button class="filter-btn" data-filter="hot-drinks">Hot Drinks</button>  
+    <button class="filter-btn" data-filter="cold-drinks">Cold Drinks</button>  
+    <button class="filter-btn" data-filter="non-coffee">Non-Coffee</button>  
+  </div>    <!-- Menu Items -->    <div class="menu-list">  <!-- Coffee -->  
+<div class="menu-item coffee hot-drinks">  
+  <img src="images/espresso.png" alt="Espresso" class="item-icon" />  
+  <div class="info">  
+    <h3>Espresso <span>$2.50</span></h3>  
+    <p>Bold single-shot coffee with intense flavor.</p>  
+  </div>  
+</div>  
+
+<div class="menu-item coffee hot-drinks">  
+  <img src="images/latte.png" alt="Latte" class="item-icon" />  
+  <div class="info">  
+    <h3>Latte <span>$3.50</span></h3>  
+    <p>Smooth espresso with creamy steamed milk.</p>  
+  </div>  
+</div>  
+
+<div class="menu-item coffee cold-drinks">  
+  <img src="images/nitro.png" alt="Nitro Cold Brew" class="item-icon" />  
+  <div class="info">  
+    <h3>Nitro Cold Brew <span>$4.00</span></h3>  
+    <p>Cold brew coffee infused with nitrogen.</p>  
+  </div>  
+</div>  
+
+<!-- Non-Coffee -->  
+<div class="menu-item non-coffee hot-drinks">  
+  <img src="images/Chai latte.jpg" alt="Chai Latte" class="item-icon" />  
+  <div class="info">  
+    <h3>Chai Latte <span>$3.25</span></h3>  
+    <p>Spiced tea with steamed milk.</p>  
+  </div>  
+</div>  
+
+<div class="menu-item non-coffee cold-drinks vegan">  
+  <img src="images/Almond milkshake.jpeg" alt="Almond Milkshake" class="item-icon" />  
+  <div class="info">  
+    <h3>Almond Milkshake <span>$3.75</span></h3>  
+    <p>Dairy-free shake with almond goodness.</p>  
+  </div>  
+</div>  
+
+<!-- Snacks -->  
+<div class="menu-item snacks">  
+  <img src="images/Blueberry muffin.jpeg" alt="Blueberry Muffin" class="item-icon" />  
+  <div class="info">  
+    <h3>Blueberry Muffin <span>$2.00</span></h3>  
+    <p>Freshly baked with juicy blueberries.</p>  
+  </div>  
+</div>  
+
+<div class="menu-item snacks vegan">  
+  <img src="images/Vegan banana bread.jpeg" alt="Vegan Banana Bread" class="item-icon" />  
+  <div class="info">  
+    <h3>Vegan Banana Bread <span>$2.75</span></h3>  
+    <p>Moist banana bread made vegan.</p>  
+  </div>  
+</div>  
+
+<div class="menu-item snacks vegan">  
+  <img src="images/Avocado toast.png" alt="Avocado Toast" class="item-icon" />  
+  <div class="info">  
+    <h3>Avocado Toast <span>$4.25</span></h3>  
+    <p>Sourdough with smashed avocado & chili flakes.</p>  
+  </div>  
+</div>
+
+  </div>    <!-- Suggestion Box -->    <div class="suggestion-box">  
+    <h2>Got a new drink idea?</h2>  
+    <textarea placeholder="Your suggestion..."></textarea><br>  
+    <button>Submit</button>  
+  </div>  
+</main>  <footer>  
+  <p>&copy; 2025 Cozy Coffee Shop | All Rights Reserved</p>  
+</footer>  <script>  
+  const filterButtons = document.querySelectorAll('.filter-btn');  
+  const menuItems = document.querySelectorAll('.menu-item');  
+  
+  filterButtons.forEach(btn => {  
+    btn.addEventListener('click', () => {  
+      document.querySelector('.filter-btn.active').classList.remove('active');  
+      btn.classList.add('active');  
+      const filter = btn.getAttribute('data-filter');  
+  
+      menuItems.forEach(item => {  
+        if (filter === 'all' || item.classList.contains(filter)) {  
+          item.style.display = 'flex';  
+        } else {  
+          item.style.display = 'none';  
+        }  
+      });  
+    });  
+  });  
+</script>  </body>  
+</html>  
+
